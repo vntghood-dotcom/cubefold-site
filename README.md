@@ -27,7 +27,7 @@ between the pages is relative, so the site works under `/cubefold-site/` and on 
 1. Edit the page's `index.html` directly (and its counterpart in the other language). Paragraphs are `<p>`, lists `<ul>`,
    section headings `<h2>`, subsections `<h3>`; e-mail addresses are `mailto:` links.
 2. Run `./check.sh` - it fails if a placeholder (`{{`) is left or a page loads or links something from another host
-   (only the privacy pages of Google, Apple and GitHub may be linked).
+   (only the privacy pages of Google, Firebase, Apple and GitHub may be linked).
 3. Commit and push to `main`; GitHub Pages publishes within a few minutes.
 
 **Changes to the privacy policy (Datenschutzerklärung) or the legal notice (Impressum) are agreed with the owner first**,
